@@ -3,7 +3,7 @@
 REST API backend for the Pokémon Team Builder full-stack app. Handles user registration, JWT authentication, and full CRUD on Pokémon teams. Deployed on AWS Elastic Beanstalk with PostgreSQL on Supabase.
 
 > **Live API:** http://pkm-team-builder-env.eba-fkwsgg63.us-west-2.elasticbeanstalk.com  
-> **Frontend:** [pkmteambuilder.xyz](https://pkmteambuilder.xyz)
+> **Frontend:** [pkmteambuilder.online](https://pkmteambuilder.online)
 
 ## Tech Stack
 
@@ -76,5 +76,5 @@ Deployed to AWS Elastic Beanstalk (us-west-2, single instance, free tier).
 - [ ] Edit team endpoint (PUT /teams/{id})
 - [ ] Team ownership authorization — verify JWT trainerId matches team's trainerId before returning data
 - [ ] Catch IllegalArgumentException in TrainerController → return 400 (currently returns 403)
-- [ ] Point domain (pkmteambuilder.xyz) at AWS via Cloudflare proxy for HTTPS
+- [ ] Point domain (pkmteambuilder.online) at AWS via Cloudflare proxy for HTTPS
 - [ ] Bump password minimum length (currently 4)
